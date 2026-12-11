@@ -1,0 +1,27 @@
+# Игнорировать всё, кроме основной версии дерева и папок sources, photos
+/*
+!/Дерево Чистотиных.html
+!/sources/
+!/photos/
+!/.gitignore
+!/.gitattributes
+!README.md
+
+# Технические файлы и папки (игнорируются на любой глубине, в том числе внутри sources/ и photos/)
+.DS_Store
+._*
+__MACOSX/
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
+.vscode/
+.idea/
+node_modules/
