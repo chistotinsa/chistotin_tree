@@ -1,3 +1,6 @@
+<img width="1495" height="703" alt="image" src="https://github.com/user-attachments/assets/7aeef0cb-c357-4be1-aa3a-2738b8dc6a2d" />
+
+
 # Генеалогическое древо Чистотиных
 
 Дерево открывается **локально** с любой ОС.
